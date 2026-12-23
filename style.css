@@ -1,18 +1,23 @@
 /* =========================================================
-   PERSONALIZE: Change your site's color theme right here!
-   Just swap the hex codes (e.g. #e94560) to recolor the site.
+   HAND-DRAWN / COMIC INK / WHITE CANVAS AESTHETIC
+   Inspired by Esoteric Ebb, Rockbeasts & Dispatch
    ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Bangers&family=Patrick+Hand&display=swap');
+
 :root {
-    --bg-color: #12121e;        /* Main page background */
-    --card-bg: #1e1e30;         /* Card and section background */
-    --text-main: #eaeaea;       /* Main readable text */
-    --text-muted: #a0a0b8;      /* Dates, ratings, secondary text */
-    --accent-color: #ff6b6b;    /* Highlights, links, badges (coral red) */
-    --accent-hover: #ff8787;    /* Hover color for links */
-    --border-color: #2e2e4a;    /* Subtle dividing lines */
+    /* Paper & Ink Palette */
+    --bg-color: #f6f3ea;        /* Warm sketchbook white / off-white paper */
+    --card-bg: #ffffff;         /* Crisp white panel inside the ink lines */
+    --text-main: #181818;       /* Deep India ink black */
+    --text-muted: #55524d;      /* Pencil / charcoal gray for dates & meta */
+    --accent-color: #d94a38;    /* Vintage comic red-orange (swap freely!) */
+    --accent-hover: #f2b705;    /* Mustard/marker yellow on hover */
+    --highlight-bg: #fff3b0;    /* Highlighter wash for subtle accents */
+    --border-color: #181818;    /* Thick black ink borders */
 }
 
-/* Basic reset so everything looks consistent across browsers */
+/* Basic reset */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -20,14 +25,18 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Patrick Hand', 'Comic Sans MS', cursive, sans-serif;
+    font-size: 1.15rem;
     background-color: var(--bg-color);
+    /* Subtle hand-inked dot-grid sketchbook texture */
+    background-image: radial-gradient(rgba(24, 24, 24, 0.12) 1px, transparent 1px);
+    background-size: 22px 22px;
     color: var(--text-main);
-    line-height: 1.7;
+    line-height: 1.65;
 }
 
 .container {
-    max-width: 900px;
+    max-width: 920px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -35,144 +44,218 @@ body {
 /* HEADER & NAVIGATION */
 header {
     background-color: var(--card-bg);
-    border-bottom: 2px solid var(--border-color);
+    border-bottom: 4px solid var(--border-color);
+    /* Slightly uneven comic panel bottom shadow */
+    box-shadow: 0 6px 0 rgba(24, 24, 24, 0.1);
     padding: 40px 0 25px;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 45px;
 }
 
 header h1 {
-    font-size: 2.5rem;
+    font-family: 'Bangers', 'Architects Daughter', cursive;
+    font-size: 3.4rem;
     color: var(--accent-color);
-    letter-spacing: 1px;
+    letter-spacing: 2.5px;
     margin-bottom: 8px;
+    /* Crisp comic-book ink outline & drop shadow */
+    text-shadow: 3px 3px 0 var(--border-color);
+    transform: rotate(-1deg);
+    display: inline-block;
 }
 
 .tagline {
     color: var(--text-muted);
-    font-size: 1.05rem;
-    margin-bottom: 20px;
+    font-size: 1.2rem;
+    margin-bottom: 22px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 nav a {
     color: var(--text-main);
+    background-color: var(--card-bg);
     text-decoration: none;
-    margin: 0 12px;
-    font-weight: 600;
-    transition: color 0.2s ease;
+    font-family: 'Architects Daughter', cursive;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 6px 14px;
+    border: 2.5px solid var(--border-color);
+    /* Wobbly hand-drawn corners */
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 3px 3px 0 var(--border-color);
+    transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 nav a:hover {
-    color: var(--accent-color);
+    background-color: var(--accent-hover);
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 var(--border-color);
 }
 
 /* SECTIONS */
 section {
-    margin-bottom: 50px;
+    margin-bottom: 55px;
 }
 
 .section-title {
-    font-size: 1.6rem;
-    margin-bottom: 20px;
-    border-left: 4px solid var(--accent-color);
-    padding-left: 12px;
+    font-family: 'Bangers', 'Architects Daughter', cursive;
+    font-size: 2.1rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+    display: inline-block;
+    padding: 2px 14px;
+    background-color: var(--highlight-bg);
+    border: 2.5px solid var(--border-color);
+    border-radius: 4px 18px 6px 14px / 14px 6px 18px 4px;
+    box-shadow: 3px 3px 0 var(--border-color);
+    transform: rotate(-0.8deg);
 }
 
-/* FEATURED REVIEW */
+/* FEATURED REVIEW (Comic Panel Style) */
 .featured-card {
     background-color: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 30px;
+    border: 3.5px solid var(--border-color);
+    border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
+    box-shadow: 7px 7px 0 var(--border-color);
+    padding: 32px;
+    position: relative;
 }
 
 .badge {
     display: inline-block;
     background-color: var(--accent-color);
-    color: #fff;
-    font-size: 0.75rem;
+    color: #ffffff;
+    font-family: 'Architects Daughter', cursive;
+    font-size: 0.8rem;
     font-weight: bold;
     text-transform: uppercase;
-    padding: 4px 10px;
-    border-radius: 4px;
-    margin-bottom: 12px;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+    border: 2.5px solid var(--border-color);
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 2px 2px 0 var(--border-color);
+    margin-bottom: 14px;
+    transform: rotate(-2deg);
 }
 
 .featured-card h2 {
-    font-size: 1.9rem;
+    font-family: 'Architects Daughter', cursive;
+    font-size: 1.85rem;
+    line-height: 1.3;
     margin-bottom: 8px;
+    color: var(--text-main);
 }
 
 .meta {
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed rgba(24, 24, 24, 0.25);
 }
 
 .featured-card p {
     margin-bottom: 14px;
 }
 
-/* REVIEWS GRID */
+/* REVIEWS GRID (Sketchbook / Zine Cards) */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+    gap: 24px;
 }
 
 .card {
     background-color: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 20px;
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    border: 3px solid var(--border-color);
+    border-radius: 14px 255px 12px 225px / 225px 12px 255px 14px;
+    box-shadow: 5px 5px 0 var(--border-color);
+    padding: 22px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Subtle alternating tilt for a hand-placed comic panel feel */
+.card:nth-child(odd) {
+    transform: rotate(-0.6deg);
+}
+
+.card:nth-child(even) {
+    transform: rotate(0.7deg);
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    border-color: var(--accent-color);
+    transform: translate(-3px, -4px) rotate(0deg);
+    box-shadow: 8px 8px 0 var(--accent-color);
+    border-color: var(--border-color);
 }
 
 .card h3 {
-    font-size: 1.3rem;
+    font-family: 'Bangers', 'Architects Daughter', cursive;
+    font-size: 1.7rem;
+    letter-spacing: 1px;
     color: var(--accent-color);
     margin-bottom: 6px;
 }
 
-/* QUICK THOUGHTS */
+/* QUICK THOUGHTS (Sticky Notes / Margin Scribbles) */
 .thought-list {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 18px;
 }
 
 .thought-item {
     background-color: var(--card-bg);
-    border-left: 3px solid var(--accent-color);
-    padding: 16px 20px;
-    border-radius: 0 8px 8px 0;
+    border: 2.5px solid var(--border-color);
+    border-left: 8px solid var(--accent-color);
+    border-radius: 4px 18px 8px 14px / 12px 6px 14px 8px;
+    box-shadow: 4px 4px 0 var(--border-color);
+    padding: 18px 22px;
+}
+
+.thought-item:nth-child(even) {
+    border-left-color: var(--accent-hover);
+    background-color: #fffdf5;
 }
 
 .date {
-    display: block;
+    display: inline-block;
+    font-family: 'Architects Daughter', cursive;
     font-size: 0.85rem;
-    color: var(--text-muted);
-    margin-bottom: 4px;
+    font-weight: bold;
+    color: var(--text-main);
+    background-color: var(--highlight-bg);
+    padding: 2px 8px;
+    border: 1.5px solid var(--border-color);
+    border-radius: 3px;
+    margin-bottom: 8px;
 }
 
 /* ABOUT */
 .about-box {
-    background-color: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 25px;
+    background-color: #fffdf5;
+    border: 3px solid var(--border-color);
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 6px 6px 0 var(--border-color);
+    padding: 28px;
 }
 
 /* FOOTER */
 footer {
     text-align: center;
     padding: 25px 0;
-    border-top: 1px solid var(--border-color);
+    border-top: 3px dashed var(--border-color);
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-family: 'Architects Daughter', cursive;
+    font-size: 0.95rem;
+    margin-top: 20px;
 }
