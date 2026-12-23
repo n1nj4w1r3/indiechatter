@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- PERSONALIZE: Change the tab title in your browser -->
-    <title>Indie Chatter | Thoughts & Reviews on Indie Games</title>
-    <!-- This line connects your HTML to your CSS file -->
+    <title>Indie Chatter | Thoughts, Impressions & Reviews</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,15 +12,14 @@
     <!-- HEADER SECTION: Site Title & Navigation -->
     <header>
         <div class="container">
-            <!-- PERSONALIZE: Your site name and tagline -->
             <h1>Indie Chatter</h1>
-            <p class="tagline">A passion project dedicated to independent video games, late-night thoughts, and hidden gems.</p>
+            <p class="tagline">A passion project dedicated to independent video games, demo impressions, and long-form reviews.</p>
             
             <nav>
-                <a href="#featured">Featured</a>
-                <a href="#reviews">Reviews</a>
-                <a href="#thoughts">Quick Thoughts</a>
-                <a href="#about">About</a>
+                <a href="featured/abc-game.html">Featured</a>
+                <a href="impressions/rock-beasts.html">Impressions</a>
+                <a href="reviews/abc-game.html">Reviews</a>
+                <a href="about.html">About</a>
             </nav>
         </div>
     </header>
@@ -29,76 +27,47 @@
     <!-- MAIN CONTENT -->
     <main class="container">
 
-        <!-- FEATURED REVIEW SECTION -->
+        <!-- FEATURED SPOTLIGHT -->
         <section id="featured" class="featured-card">
-            <span class="badge">Latest Review</span>
-            <!-- PERSONALIZE: Edit your main featured post here -->
-            <h2>Hollow Knight: Why Getting Lost Never Felt So Good</h2>
-            <p class="meta">Published: December 2026 | Rating: 9.5 / 10 | Genre: Metroidvania</p>
+            <span class="badge">Featured</span>
+            <h2><a href="featured/abc-game.html" style="color: inherit; text-decoration: none;">Featured: ABC Game</a></h2>
+            <p class="meta">Category: Featured | Status: Placeholder</p>
             <p>
-                Team Cherry didn't just make a tough platformer; they crafted a melancholic, breathing world that rewards curiosity over hand-holding. From the subtle cello notes in Dirtmouth to the terrifying quiet of Deepnest, every corner feels deliberately placed...
+                A spotlight placeholder for your featured indie game article, deep dive, or current obsession.
             </p>
-            <p>
-                <em>(Write the rest of your full review right here! You can add as many &lt;p&gt; paragraphs as you want.)</em>
-            </p>
+            <p><a href="featured/abc-game.html" style="color: var(--accent-color); font-weight: bold;">Read featured post &rarr;</a></p>
         </section>
 
-        <!-- RECENT REVIEWS GRID -->
+        <!-- IMPRESSIONS SECTION -->
+        <section id="impressions">
+            <h2 class="section-title">First Impressions</h2>
+            <div class="grid">
+                
+                <!-- IMPRESSION CARD 1: Copy and paste this <article> block to add a new impression -->
+                <article class="card">
+                    <h3><a href="impressions/rock-beasts.html" style="color: inherit; text-decoration: none;">First Impressions: Rock Beasts</a></h3>
+                    <p class="meta">Demo Impression | Dec 2026</p>
+                    <p>Early thoughts and vibes from playing the Rock Beasts demo. Click through to read the full write-up.</p>
+                    <p><a href="impressions/rock-beasts.html" style="color: var(--accent-color); font-weight: bold;">Read impression &rarr;</a></p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- REVIEWS SECTION -->
         <section id="reviews">
-            <h2 class="section-title">Recent Reviews</h2>
+            <h2 class="section-title">Long-Form Reviews</h2>
             <div class="grid">
                 
                 <!-- REVIEW CARD 1: Copy and paste this <article> block to add a new review -->
                 <article class="card">
-                    <h3>Celeste</h3>
-                    <p class="meta">Rating: 10 / 10 | Platformer</p>
-                    <p>A masterclass in pairing tight, forgiving controls with a genuinely moving story about anxiety and perseverance. The soundtrack alone is worth the price of admission.</p>
-                </article>
-
-                <!-- REVIEW CARD 2 -->
-                <article class="card">
-                    <h3>Outer Wilds</h3>
-                    <p class="meta">Rating: 10 / 10 | Mystery / Exploration</p>
-                    <p>A game you can only truly play once. Progress isn't locked behind upgrades, but behind your own knowledge of a ticking-clock solar system.</p>
-                </article>
-
-                <!-- REVIEW CARD 3 -->
-                <article class="card">
-                    <h3>Stardew Valley</h3>
-                    <p class="meta">Rating: 9 / 10 | Cozy Sim</p>
-                    <p>Proof that a single passionate developer can redefine a genre. There is no wrong way to spend a day in Pelican Town.</p>
+                    <h3><a href="reviews/abc-game.html" style="color: inherit; text-decoration: none;">Review: ABC Game</a></h3>
+                    <p class="meta">Full Review | Placeholder</p>
+                    <p>Placeholder card for your first full-length indie game review. Replace this whenever you finish one!</p>
+                    <p><a href="reviews/abc-game.html" style="color: var(--accent-color); font-weight: bold;">Read full review &rarr;</a></p>
                 </article>
 
             </div>
-        </section>
-
-        <!-- QUICK THOUGHTS / BLOG SECTION -->
-        <section id="thoughts">
-            <h2 class="section-title">Quick Thoughts & Dev Notes</h2>
-            <div class="thought-list">
-                
-                <!-- THOUGHT ENTRY 1: Copy and paste this <div> to add a new thought -->
-                <div class="thought-item">
-                    <span class="date">Dec 23, 2026</span>
-                    <p><strong>On Pixel Art Fatigue:</strong> People say there are too many pixel art indie games, and I strongly disagree. Good pixel art has just as much style and personality as high-budget 3D graphics.</p>
-                </div>
-
-                <!-- THOUGHT ENTRY 2 -->
-                <div class="thought-item">
-                    <span class="date">Dec 18, 2026</span>
-                    <p><strong>Currently Playing:</strong> Just started a new run in Balatro and I think my weekend is officially gone. Send help.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ABOUT SECTION -->
-        <section id="about" class="about-box">
-            <h2 class="section-title">About This Site</h2>
-            <!-- PERSONALIZE: Tell visitors a little about yourself -->
-            <p>
-                Welcome! I'm a gamer who fell in love with the creativity and heart found in independent games. I built this simple corner of the internet to archive my reviews, share random thoughts, and shine a light on smaller studios doing amazing things.
-            </p>
         </section>
 
     </main>
@@ -106,8 +75,7 @@
     <!-- FOOTER SECTION -->
     <footer>
         <div class="container">
-            <!-- PERSONALIZE: Update your name or add social links -->
-            <p>&copy; 2026 Indie Chatter | Made with passion & hosted on GitHub Pages.</p>
+            <p>&copy; 2026 Indie Chatter | Made with passion &amp; hosted on GitHub Pages.</p>
         </div>
     </footer>
 
